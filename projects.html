@@ -1,0 +1,78 @@
+<!-- projects.html -->
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projelerimiz | Güneş Enerjisi</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body { font-family: Arial, sans-serif; margin:0; }
+nav { background:#064e3b; padding:10px; text-align:center; }
+nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+header { background:#0f766e; color:#fff; padding:40px; text-align:center; }
+section { padding:50px 20px; max-width:1200px; margin:auto; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:25px; }
+.project { border:1px solid #ddd; border-radius:10px; overflow:hidden; }
+.project img { width:100%; height:200px; object-fit:cover; }
+.project-content { padding:20px; }
+h2 { color:#0f766e; }
+nav a.active {
+  color: #facc15;          /* Sarı renk */
+  border-bottom: 2px solid #facc15;  /* Alt çizgi */
+}
+</style>
+</head>
+<body>
+
+
+<nav>
+<a href="main.html">Ana Sayfa</a>
+<a href="aboutUs.html">Biz Kimiz?</a>
+<a href="projects.html" class ="active">Projeler</a>
+</nav>
+
+
+<header>
+<h1>Projelerimiz</h1>
+<p>Tamamladığımız bazı güneş enerjisi projeleri</p>
+</header>
+
+
+<section>
+<div class="grid">
+
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" alt="Çatı GES Projesi">
+<div class="project-content">
+<h3>Konut Çatı GES</h3>
+<p>Bir müstakil ev için kurulan 10 kW gücünde çatı tipi güneş enerjisi sistemi.</p>
+</div>
+</div>
+
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1584277261846-c6a1672ed979" alt="Tarım GES">
+<div class="project-content">
+<h3>Tarımsal Sulama Sistemi</h3>
+<p>Tarım arazisi için kurulan off-grid güneş enerjisi ve sulama çözümü.</p>
+</div>
+</div>
+
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1592833159058-5d9b20f6f2c4" alt="Fabrika GES">
+<div class="project-content">
+<h3>Ticari GES Kurulumu</h3>
+<p>Küçük ölçekli bir işletme için yıllık enerji maliyetini düşüren GES projesi.</p>
+</div>
+</div>
+
+
+</div>
+</section>
+
+
+</body>
+</html>
